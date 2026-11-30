@@ -1,0 +1,19 @@
+# Rules that tools/check_scopes.py reports as dead but are deliberately kept.
+# Format: selector  # reason
+# "Old name" means the scope was written from memory and is not what VS Code's built-in grammar
+# emits. The corrected scope sits next to it in the same rule. The old name stays in case an
+# extension's grammar (rust, Go, Ruby, YAML, HTML and so on) really uses it.
+entity.name.lifetime.rust  # old name; corrected scope is entity.name.type.lifetime.rust
+storage.modifier.lifetime.rust  # old name; no built-in grammar emits it
+support.function.std.rust  # old name; no built-in grammar emits it
+entity.name.package.go  # old name; corrected scope is entity.name.type.package.go
+constant.other.symbol.ruby  # old name; corrected scope is constant.language.symbol.ruby
+constant.other.symbol.hashkey.ruby  # old name; corrected scope is constant.language.symbol.hashkey.ruby
+entity.name.type.anchor.yaml  # old name; corrected scope is variable.other.anchor.yaml
+punctuation.separator.key-value.mapping.yaml  # old name; the grammar uses punctuation.separator.map.value.yaml, which is already punctuation gray
+constant.character.entity.html  # old name; corrected scopes are constant.character.entity.named and .numeric
+punctuation.definition.fenced.markdown  # not emitted; punctuation.definition.markdown already covers fences
+beginning.punctuation.definition.list.markdown  # not emitted; the markup.list rule already colors list bullets
+entity.name.type.base-image.dockerfile  # not emitted by the built-in grammar; may come from the Docker extension
+entity.name.image.dockerfile  # not emitted by the built-in grammar; may come from the Docker extension
+entity.name.tag.jsx  # old name; corrected scope is entity.name.tag.js.jsx

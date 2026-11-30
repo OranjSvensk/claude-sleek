@@ -5,3 +5,7 @@ Thumbs.db
 commit-message.txt
 
 __pycache__/
+
+# Private session handoff notes
+handoffs/
+HANDOFF*.md

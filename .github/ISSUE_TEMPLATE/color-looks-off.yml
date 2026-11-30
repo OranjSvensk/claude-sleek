@@ -1,0 +1,67 @@
+name: A color looks off
+description: A syntax color, interface color or terminal color looks wrong or is hard to read
+title: "[Color] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping. The two things that make a color report easy to fix are **which theme** and **which token** (the piece of code or interface element). The steps below show how to find the token.
+  - type: dropdown
+    id: theme
+    attributes:
+      label: Theme
+      options:
+        - Claude Ember
+        - Claude Ember Black
+        - Claude Parchment
+        - Claude Ember (No Italics)
+        - Claude Ember Black (No Italics)
+        - Claude Parchment (No Italics)
+        - Claude Ember High Contrast
+        - Claude Parchment High Contrast
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it look off?
+      options:
+        - Code (syntax color)
+        - Interface (sidebar, tabs, status bar, panels...)
+        - Terminal inside the editor
+        - Windows Terminal color scheme
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language or file type
+      description: For code colors. For example Python, Ruby, YAML, Markdown.
+  - type: textarea
+    id: what
+    attributes:
+      label: What looks off?
+      description: What do you see, and what did you expect? If it is hard to read, say which text and which background.
+    validations:
+      required: true
+  - type: textarea
+    id: scopes
+    attributes:
+      label: Token and scopes (optional, very helpful for code colors)
+      description: |
+        In the editor press `Ctrl+Shift+P`, run **Developer: Inspect Editor Tokens and Scopes**, then click the token that looks wrong. Paste the "textmate scopes" list and the foreground color it shows. Press `Esc` to close the popup.
+      render: text
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot (optional)
+      description: Drag and drop an image here.
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Claude Sleek version, and VS Code or VSCodium version (Help > About).
+      placeholder: "Claude Sleek 2.2.0, VSCodium 1.100"
+    validations:
+      required: true

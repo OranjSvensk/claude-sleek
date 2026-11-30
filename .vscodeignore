@@ -10,3 +10,6 @@ assets/**
 **/__pycache__/**
 *.vsix
 commit-message.txt
+CONTRIBUTING.md
+handoffs/**
+HANDOFF*.md

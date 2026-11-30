@@ -1,0 +1,26 @@
+name: Request a language, terminal or feature
+description: Ask for syntax rules for a language, a terminal color scheme, or something else
+title: "[Request] "
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it?
+      options:
+        - Syntax colors for a language
+        - Color scheme for a terminal app
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Which language, terminal or feature?
+      placeholder: "C#, Kotlin, WezTerm..."
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Anything that would help
+      description: A short sample file for a language, or a link to the terminal's color scheme format.

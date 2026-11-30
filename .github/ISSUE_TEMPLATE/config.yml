@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Install and customize help
+    url: https://github.com/OranjSvensk/claude-sleek#readme
+    about: The README covers installing, accent colors and the Windows Terminal schemes.
