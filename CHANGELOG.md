@@ -9,12 +9,14 @@ Two checks that prove the themes are correct, and the color fixes the new checks
 - `tools/check_keys.py` now also fails on any UI key VS Code does not recognise, so a misspelled or renamed key can no longer slip through silently. Before this it only compared the themes with each other.
 - `tools/check_colorblind.py`: simulates protanopia, deuteranopia and tritanopia (Machado et al. 2009, full severity) and measures how far apart colors stay with CIEDE2000. It covers every pair of the main syntax colors plus the red/green meanings (git added/deleted, test passed/failed, error/warning, terminal red/green). `--strict` fails on any pair that becomes nearly identical, and CI now runs it that way.
 - A CI step for the colorblind check.
+- `tools/check_scopes.py` and `tools/scope_allowlist.txt`: reads the grammars that ship with VS Code and lists theme rules whose scope names no grammar emits (the kind of mistake that fixes the Ruby, Go, Rust, YAML and HTML colors below). Run by hand with a VS Code checkout, so it is not part of CI.
+- `social-preview` image in `assets/` for the GitHub repo, and a `CONTRIBUTING.md`.
 
 ### Changed
 - Syntax colors nudged so that no pair of main syntax colors becomes nearly identical for color blindness. The shifts are mostly in lightness, because lightness is what colorblind vision keeps. Claude Ember and Ember Black changed slightly (keywords, strings, functions, types, numbers). The Parchment themes changed more: functions are now a darker brown, types a deeper blue, strings a deeper green and keywords a deeper terracotta. Both High Contrast themes changed in the same way. All contrast targets still pass.
 - Bright red and bright green terminal colors in Claude Parchment and Claude Parchment High Contrast moved slightly apart, which also updates their Windows Terminal schemes.
 - `tools/__pycache__/` is no longer tracked by git and is ignored.
-- The screenshots in `images/` show the previous colors.
+- The screenshots in `images/` are replaced by a language gallery: one image per theme with code samples in 21 languages, colored by the real theme file and VS Code's own grammars. The README's Screenshots section is now the Gallery.
 
 ### Fixed
 - Five syntax rules used scope names that VS Code's built-in grammars never emit, so they never matched. The corrected names are added next to the old ones (extension grammars may still use those):
@@ -23,6 +25,7 @@ Two checks that prove the themes are correct, and the color fixes the new checks
   - Rust lifetimes: `entity.name.type.lifetime.rust` and its tick (they were the type blue).
   - YAML anchor names: `variable.other.anchor.yaml` (the `&` and the `*alias` were teal but the name was plain).
   - HTML entities such as `&amp;`: `constant.character.entity.named` and `.numeric` (the old selector could never match).
+  - JSX tag names: `entity.name.tag.js.jsx` (found by the new scope check).
 
 ### Removed
 - Four UI keys that current VS Code no longer has and ignored: `scm.historyItemAdditionsForeground`, `scm.historyItemDeletionsForeground`, `scm.historyItemStatisticsBorder` and `inlineChat.regionHighlight`. No visible change.

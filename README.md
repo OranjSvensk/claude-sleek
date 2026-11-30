@@ -25,24 +25,44 @@ The No Italics variants use exactly the same colors as their parent themes. They
 
 The High Contrast themes are tuned separately: every text color clears 7:1 against the background, and VS Code outlines panels, tabs and widgets with the theme's border color. VS Code can switch to a high contrast theme automatically if you set `window.autoDetectColorScheme` and your operating system is in a high contrast mode.
 
-## Screenshots
+## Gallery
 
-Every screenshot shows [`demo/showcase.py`](demo/showcase.py) in VSCodium with the explorer, tabs and a terminal open, so one image covers the editor, the interface and the terminal colors. Click an image for the full size.
+Each image shows one theme on small code samples in 21 languages. The colors come from the real theme file and VS Code's own grammars, so they match what the editor shows. Click an image for the full size.
 
-| Claude Ember | Claude Ember Black | Claude Parchment |
-| :---: | :---: | :---: |
-| <a href="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/ember.png"><img src="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/ember.png" alt="Claude Ember"></a> | <a href="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/ember-black.png"><img src="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/ember-black.png" alt="Claude Ember Black"></a> | <a href="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/parchment.png"><img src="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/parchment.png" alt="Claude Parchment"></a> |
+### Claude Ember
 
-| Claude Ember High Contrast | Claude Parchment High Contrast |
-| :---: | :---: |
-| <a href="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/ember-high-contrast.png"><img src="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/ember-high-contrast.png" alt="Claude Ember High Contrast"></a> | <a href="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/parchment-high-contrast.png"><img src="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/parchment-high-contrast.png" alt="Claude Parchment High Contrast"></a> |
+<a href="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/ember.png"><img src="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/ember.png" alt="Claude Ember: syntax colors in 21 languages" width="100%"></a>
+
+### Claude Parchment
+
+<a href="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/parchment.png"><img src="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/parchment.png" alt="Claude Parchment: syntax colors in 21 languages" width="100%"></a>
 
 <details>
-<summary>No Italics variants</summary>
+<summary>More themes: Ember Black, High Contrast and No Italics</summary>
 
-| Claude Ember (No Italics) | Claude Ember Black (No Italics) | Claude Parchment (No Italics) |
-| :---: | :---: | :---: |
-| <a href="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/ember-no-italics.png"><img src="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/ember-no-italics.png" alt="Claude Ember (No Italics)"></a> | <a href="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/ember-black-no-italics.png"><img src="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/ember-black-no-italics.png" alt="Claude Ember Black (No Italics)"></a> | <a href="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/parchment-no-italics.png"><img src="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/parchment-no-italics.png" alt="Claude Parchment (No Italics)"></a> |
+#### Claude Ember Black
+
+<a href="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/ember-black.png"><img src="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/ember-black.png" alt="Claude Ember Black: syntax colors in 21 languages" width="100%"></a>
+
+#### Claude Ember High Contrast
+
+<a href="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/ember-high-contrast.png"><img src="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/ember-high-contrast.png" alt="Claude Ember High Contrast: syntax colors in 21 languages" width="100%"></a>
+
+#### Claude Parchment High Contrast
+
+<a href="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/parchment-high-contrast.png"><img src="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/parchment-high-contrast.png" alt="Claude Parchment High Contrast: syntax colors in 21 languages" width="100%"></a>
+
+#### Claude Ember (No Italics)
+
+<a href="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/ember-no-italics.png"><img src="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/ember-no-italics.png" alt="Claude Ember (No Italics): syntax colors in 21 languages" width="100%"></a>
+
+#### Claude Ember Black (No Italics)
+
+<a href="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/ember-black-no-italics.png"><img src="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/ember-black-no-italics.png" alt="Claude Ember Black (No Italics): syntax colors in 21 languages" width="100%"></a>
+
+#### Claude Parchment (No Italics)
+
+<a href="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/parchment-no-italics.png"><img src="https://raw.githubusercontent.com/OranjSvensk/claude-sleek/main/images/parchment-no-italics.png" alt="Claude Parchment (No Italics): syntax colors in 21 languages" width="100%"></a>
 
 </details>
 
@@ -51,7 +71,7 @@ Every screenshot shows [`demo/showcase.py`](demo/showcase.py) in VSCodium with t
 - Flat, borderless chrome: activity bar, sidebar, tabs, title bar and status bar share one calm tone.
 - Terracotta accent on the active tab, cursor, active line number, buttons and badges.
 - Bracket pair colors with soft guides, and semantic highlighting tuned to the palette.
-- Tuned syntax for Markdown, JSON, YAML, HTML, CSS/SCSS, TypeScript, Python, Rust, Go, C/C++, Java, PHP, Ruby, shell, TOML/INI, SQL, Dockerfile, XML, diff and regular expressions.
+- Tuned syntax for Markdown, JSON, YAML, HTML, CSS/SCSS, JavaScript/JSX, TypeScript, Python, Rust, Go, C/C++, Java, PHP, Ruby, shell, TOML/INI, SQL, Dockerfile, XML, diff and regular expressions.
 - Styled sticky scroll, outline and symbol icons, notebooks, tests, settings editor, source control graph, merge editor, debug console and chat panels.
 - Full 16-color terminal palette, readable in every theme (including "black" text and dim ANSI text).
 - Matching Windows Terminal color schemes (see below).
@@ -153,6 +173,7 @@ python tools/check_parity.py            # check each No Italics theme matches it
 python tools/check_keys.py              # check every theme defines the same keys, and that VS Code knows each key
 python tools/check_colorblind.py        # report syntax and status colors that look alike with color blindness (--strict fails on any near match)
 python tools/update_vscode_keys.py ../vscode # rebuild tools/vscode_color_keys.txt from a VS Code checkout
+python tools/check_scopes.py ../vscode  # find syntax rules whose scope names VS Code never emits (needs a VS Code checkout)
 python tools/check_release.py           # check the version and theme list agree everywhere
 python tools/generate_terminals.py      # rebuild the Windows Terminal schemes in terminals/
 python tools/generate_terminals.py --check # fail if the committed schemes differ from the generator output
@@ -162,7 +183,7 @@ GitHub Actions runs all of these on every push and pull request.
 
 ## Feedback
 
-Spotted a color that looks off? Open an issue with a screenshot and the file type.
+Spotted a color that looks off? Open an issue (there is a form for it) with a screenshot and the file type. For code colors, run **Developer: Inspect Editor Tokens and Scopes**, click the token, and paste what it shows. See [CONTRIBUTING.md](CONTRIBUTING.md) for changing colors yourself.
 
 ## License
 
