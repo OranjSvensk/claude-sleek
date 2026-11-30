@@ -6,6 +6,9 @@ Exits with status 1 if a theme is missing a key the others have (or has an extra
 so a color added to one theme cannot be forgotten in another.
 
 High Contrast themes are the only ones that may (and must) define the contrast border keys.
+It also checks every UI key against tools/vscode_color_keys.txt (the keys VS Code really knows),
+because VS Code silently ignores a misspelled or renamed key. Refresh that list with
+tools/update_vscode_keys.py when you update the theme for a new VS Code version.
 """
 import json
 import sys
@@ -15,6 +18,13 @@ ROOT = Path(__file__).resolve().parent.parent
 HC_TYPES = ("hc", "hcLight")
 HC_ONLY = {"contrastBorder", "contrastActiveBorder"}
 VALID_TYPES = {"dark", "light", "hc", "hcLight"}
+KNOWN_KEYS_FILE = ROOT / "tools" / "vscode_color_keys.txt"
+
+
+def load_known_keys():
+    """Read the list of color keys VS Code knows (lines starting with # are comments)."""
+    lines = KNOWN_KEYS_FILE.read_text(encoding="utf-8").splitlines()
+    return {ln.strip() for ln in lines if ln.strip() and not ln.startswith("#")}
 
 
 def main():
@@ -34,6 +44,8 @@ def main():
     scopes_reference = set().union(*(
         {tuple(tok["scope"]) for tok in t["tokenColors"]} for t in themes.values()))
 
+    known = load_known_keys()
+
     for fname, t in themes.items():
         hc = t["type"] in HC_TYPES
         label = t["name"]
@@ -45,6 +57,8 @@ def main():
             problems.append(f"{label}: missing UI key {k}")
         for k in sorted(have - expected):
             problems.append(f"{label}: unexpected UI key {k}")
+        for k in sorted(have - known):
+            problems.append(f"{label}: {k} is not a color key VS Code knows (typo or renamed?)")
         for k in sorted(sem_reference - set(t["semanticTokenColors"])):
             problems.append(f"{label}: missing semantic token {k}")
         have_scopes = {tuple(tok["scope"]) for tok in t["tokenColors"]}

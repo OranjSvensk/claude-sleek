@@ -98,11 +98,6 @@ def v2_pairs(c):
     for kind in ("error", "warning", "info", "source"):
         yield f"debug console {kind}", c[f"debugConsole.{kind}Foreground"], panel, 4.5
 
-    # source control text on the sidebar
-    for k in ("scm.historyItemAdditionsForeground", "scm.historyItemDeletionsForeground",
-              "gitDecoration.submoduleResourceForeground"):
-        yield k, c[k], side, 4.5
-
     yield "terminal hint", c["terminal.initialHintForeground"], c["terminal.background"], 4.5
     yield "preformatted text", c["textPreformat.foreground"], c["textPreformat.background"], 4.5
     yield "banner text", c["banner.foreground"], c["banner.background"], 4.5

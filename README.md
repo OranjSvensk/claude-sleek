@@ -56,12 +56,13 @@ Every screenshot shows [`demo/showcase.py`](demo/showcase.py) in VSCodium with t
 - Full 16-color terminal palette, readable in every theme (including "black" text and dim ANSI text).
 - Matching Windows Terminal color schemes (see below).
 - Text colors checked against WCAG contrast: 4.5:1 for text, 3:1 for line numbers and icons, and 7:1 for text in the High Contrast themes.
+- Colorblind check: the main syntax colors are simulated for protanopia, deuteranopia and tritanopia, and no two of them become nearly identical. Pairs that are only hard to tell apart (such as red and green for green-weak vision) are reported, not hidden.
 
 ## Install
 
 **VSCodium / any editor using Open VSX:** open the Extensions view and search for **Claude Sleek**.
 
-**From a VSIX:** download `claude-sleek-2.1.1.vsix` from the Releases page, then Extensions view, `...` menu, **Install from VSIX...**.
+**From a VSIX:** download `claude-sleek-2.2.0.vsix` from the Releases page, then Extensions view, `...` menu, **Install from VSIX...**.
 
 **Manually:** copy this folder into your extensions folder (`%USERPROFILE%\.vscode-oss\extensions\` for VSCodium, `~/.vscode/extensions/` for VS Code) and restart.
 
@@ -149,7 +150,9 @@ python tools/generate_themes.py         # rebuild themes/ and the theme list in 
 python tools/generate_themes.py --check # fail if the committed files differ from the script's output
 python tools/check_contrast.py          # check every theme for valid colors and readable contrast
 python tools/check_parity.py            # check each No Italics theme matches its parent
-python tools/check_keys.py              # check every theme defines the same keys
+python tools/check_keys.py              # check every theme defines the same keys, and that VS Code knows each key
+python tools/check_colorblind.py        # report syntax and status colors that look alike with color blindness (--strict fails on any near match)
+python tools/update_vscode_keys.py ../vscode # rebuild tools/vscode_color_keys.txt from a VS Code checkout
 python tools/check_release.py           # check the version and theme list agree everywhere
 python tools/generate_terminals.py      # rebuild the Windows Terminal schemes in terminals/
 python tools/generate_terminals.py --check # fail if the committed schemes differ from the generator output

@@ -1,5 +1,28 @@
 # Changelog
 
+## 2.2.0
+
+Two checks that prove the themes are correct, and the color fixes the new checks called for.
+
+### Added
+- `tools/vscode_color_keys.txt` and `tools/update_vscode_keys.py`: the list of color keys VS Code knows (taken from VS Code 1.149.0) and the script that rebuilds it from a VS Code checkout.
+- `tools/check_keys.py` now also fails on any UI key VS Code does not recognise, so a misspelled or renamed key can no longer slip through silently. Before this it only compared the themes with each other.
+- `tools/check_colorblind.py`: simulates protanopia, deuteranopia and tritanopia (Machado et al. 2009, full severity) and measures how far apart colors stay with CIEDE2000. It covers every pair of the main syntax colors plus the red/green meanings (git added/deleted, test passed/failed, error/warning, terminal red/green). `--strict` fails on any pair that becomes nearly identical, and CI now runs it that way.
+- A CI step for the colorblind check.
+
+### Changed
+- Syntax colors nudged so that no pair of main syntax colors becomes nearly identical for color blindness. The shifts are mostly in lightness, because lightness is what colorblind vision keeps. Claude Ember and Ember Black changed slightly (keywords, strings, functions, types, numbers). The Parchment themes changed more: functions are now a darker brown, types a deeper blue, strings a deeper green and keywords a deeper terracotta. Both High Contrast themes changed in the same way. All contrast targets still pass.
+- Bright red and bright green terminal colors in Claude Parchment and Claude Parchment High Contrast moved slightly apart, which also updates their Windows Terminal schemes.
+- `tools/__pycache__/` is no longer tracked by git and is ignored.
+- The screenshots in `images/` show the previous colors.
+
+### Removed
+- Four UI keys that current VS Code no longer has and ignored: `scm.historyItemAdditionsForeground`, `scm.historyItemDeletionsForeground`, `scm.historyItemStatisticsBorder` and `inlineChat.regionHighlight`. No visible change.
+
+### Notes
+- The report still lists pairs that are hard to tell apart without being identical. Red against green for green-weak vision is the main one: the palette keeps its red/green meanings, and VS Code adds shape cues in some places (the git gutter, test icons).
+- Not included: syntax rules for more languages. They still need testing with "Developer: Inspect Editor Tokens and Scopes" in a real editor.
+
 ## 2.1.1
 
 This release folds the planned 2.0.1 follow-up and the planned 2.1.0 feature work into one upload. Neither 2.0.1 nor 2.1.0 was ever published. The follow-up had no code changes to ship on its own (see Notes), and the one new feature is additive, so two uploads would have been churn. It is numbered 2.1.1 to mark it as the release that covers both of those plans.
