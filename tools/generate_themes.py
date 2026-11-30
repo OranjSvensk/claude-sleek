@@ -674,7 +674,7 @@ def token_colors(p):
         t(["punctuation", "meta.brace", "punctuation.separator", "punctuation.terminator", "punctuation.accessor"], punct, "", "Punctuation"),
         t(["entity.name.tag"], kw, "", "Tags"),
         t(["entity.other.attribute-name", "entity.other.attribute-name.html"], fn, "italic", "Attributes"),
-        t(["support.class.component", "entity.name.tag.tsx", "entity.name.tag.jsx"], ty, ""),
+        t(["support.class.component", "entity.name.tag.tsx", "entity.name.tag.jsx", "entity.name.tag.js.jsx"], ty, ""),
         t(["meta.decorator", "entity.name.function.decorator", "punctuation.decorator", "meta.annotation", "storage.type.annotation"], teal, "", "Decorators"),
         t(["entity.name.type.module", "support.module", "meta.import variable.other.readwrite", "entity.name.import"], var, ""),
         t(["keyword.control.import", "keyword.control.export", "keyword.control.from", "keyword.control.default"], kw, "italic"),

@@ -838,7 +838,8 @@
       "scope": [
         "support.class.component",
         "entity.name.tag.tsx",
-        "entity.name.tag.jsx"
+        "entity.name.tag.jsx",
+        "entity.name.tag.js.jsx"
       ],
       "settings": {
         "foreground": "#bfe5ff",
