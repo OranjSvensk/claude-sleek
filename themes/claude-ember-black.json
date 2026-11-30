@@ -916,7 +916,9 @@
       "scope": [
         "entity.name.function.macro",
         "entity.name.lifetime.rust",
-        "storage.modifier.lifetime.rust"
+        "storage.modifier.lifetime.rust",
+        "entity.name.type.lifetime.rust",
+        "punctuation.definition.lifetime.rust"
       ],
       "settings": {
         "foreground": "#7ccfc0",
@@ -1145,6 +1147,7 @@
     {
       "scope": [
         "entity.name.type.anchor.yaml",
+        "variable.other.anchor.yaml",
         "variable.other.alias.yaml",
         "punctuation.definition.anchor.yaml",
         "punctuation.definition.alias.yaml"
@@ -1230,6 +1233,8 @@
     {
       "scope": [
         "constant.character.entity.html",
+        "constant.character.entity.named",
+        "constant.character.entity.numeric",
         "punctuation.definition.entity.html"
       ],
       "settings": {
@@ -1448,7 +1453,8 @@
     },
     {
       "scope": [
-        "entity.name.package.go"
+        "entity.name.package.go",
+        "entity.name.type.package.go"
       ],
       "settings": {
         "foreground": "#7ccfc0",
@@ -1532,7 +1538,11 @@
       "scope": [
         "constant.other.symbol.ruby",
         "constant.other.symbol.hashkey.ruby",
-        "punctuation.definition.constant.ruby"
+        "constant.language.symbol.ruby",
+        "constant.language.symbol.hashkey.ruby",
+        "constant.language.symbol.interpolated.ruby",
+        "punctuation.definition.constant.ruby",
+        "punctuation.definition.constant.hashkey.ruby"
       ],
       "settings": {
         "foreground": "#e8c27a",

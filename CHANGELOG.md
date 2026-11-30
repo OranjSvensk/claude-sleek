@@ -16,6 +16,14 @@ Two checks that prove the themes are correct, and the color fixes the new checks
 - `tools/__pycache__/` is no longer tracked by git and is ignored.
 - The screenshots in `images/` show the previous colors.
 
+### Fixed
+- Five syntax rules used scope names that VS Code's built-in grammars never emit, so they never matched. The corrected names are added next to the old ones (extension grammars may still use those):
+  - Ruby symbols: `constant.language.symbol.*` (the word of `:title` was violet while its colon was gold).
+  - Go package names: `entity.name.type.package.go` (they were the type blue).
+  - Rust lifetimes: `entity.name.type.lifetime.rust` and its tick (they were the type blue).
+  - YAML anchor names: `variable.other.anchor.yaml` (the `&` and the `*alias` were teal but the name was plain).
+  - HTML entities such as `&amp;`: `constant.character.entity.named` and `.numeric` (the old selector could never match).
+
 ### Removed
 - Four UI keys that current VS Code no longer has and ignored: `scm.historyItemAdditionsForeground`, `scm.historyItemDeletionsForeground`, `scm.historyItemStatisticsBorder` and `inlineChat.regionHighlight`. No visible change.
 

@@ -681,7 +681,7 @@ def token_colors(p):
         t(["invalid", "invalid.illegal"], p["red"], "underline"),
         t(["invalid.deprecated"], gold, "strikethrough"),
         t(["keyword.other.special-method", "support.function.builtin", "support.function.magic.python", "support.variable.magic.python"], teal, ""),
-        t(["entity.name.function.macro", "entity.name.lifetime.rust", "storage.modifier.lifetime.rust"], teal, ""),
+        t(["entity.name.function.macro", "entity.name.lifetime.rust", "storage.modifier.lifetime.rust", "entity.name.type.lifetime.rust", "punctuation.definition.lifetime.rust"], teal, ""),
         t(["variable.other.env", "variable.other.normal.shell", "punctuation.definition.variable.shell"], gold, ""),
         t(["markup.inserted"], p["green"], ""),
         t(["markup.deleted"], p["red"], ""),
@@ -709,7 +709,7 @@ def token_colors(p):
         t(["punctuation.definition.dictionary", "punctuation.definition.array", "punctuation.separator.dictionary", "punctuation.separator.array"], punct, ""),
 
         # ---- YAML ----
-        t(["entity.name.type.anchor.yaml", "variable.other.alias.yaml", "punctuation.definition.anchor.yaml", "punctuation.definition.alias.yaml"], teal, "", "YAML anchors"),
+        t(["entity.name.type.anchor.yaml", "variable.other.anchor.yaml", "variable.other.alias.yaml", "punctuation.definition.anchor.yaml", "punctuation.definition.alias.yaml"], teal, "", "YAML anchors"),
         t(["punctuation.definition.block.sequence.item.yaml"], acc, ""),
         t(["punctuation.separator.key-value.mapping.yaml"], punct, ""),
         t(["keyword.control.flow.block-scalar.literal.yaml", "keyword.control.flow.block-scalar.folded.yaml", "storage.modifier.chomping-indicator.yaml"], kw, ""),
@@ -719,7 +719,7 @@ def token_colors(p):
         t(["punctuation.definition.tag", "punctuation.definition.tag.begin.html", "punctuation.definition.tag.end.html"], punct, "", "Tag brackets"),
         t(["punctuation.separator.key-value.html"], punct, ""),
         t(["meta.tag.metadata.doctype.html", "meta.tag.metadata.doctype.html entity.name.tag", "meta.tag.metadata.doctype.html punctuation.definition.tag"], p["faint"], "", "DOCTYPE"),
-        t(["constant.character.entity.html", "punctuation.definition.entity.html"], teal, "", "HTML entities"),
+        t(["constant.character.entity.html", "constant.character.entity.named", "constant.character.entity.numeric", "punctuation.definition.entity.html"], teal, "", "HTML entities"),
 
         # ---- CSS / SCSS / Less ----
         t(["entity.name.tag.css", "entity.name.tag.scss", "entity.name.tag.less"], kw, "", "CSS element selectors"),
@@ -749,7 +749,7 @@ def token_colors(p):
         t(["entity.name.module.rust"], ty, ""),
 
         # Go
-        t(["entity.name.package.go"], teal, "", "Go packages"),
+        t(["entity.name.package.go", "entity.name.type.package.go"], teal, "", "Go packages"),
 
         # C / C++
         t(["keyword.control.directive", "punctuation.definition.directive", "entity.name.function.preprocessor"], teal, "", "C preprocessor"),
@@ -765,7 +765,7 @@ def token_colors(p):
         t(["support.other.namespace.php"], ty, ""),
 
         # Ruby
-        t(["constant.other.symbol.ruby", "constant.other.symbol.hashkey.ruby", "punctuation.definition.constant.ruby"], gold, "", "Ruby symbols"),
+        t(["constant.other.symbol.ruby", "constant.other.symbol.hashkey.ruby", "constant.language.symbol.ruby", "constant.language.symbol.hashkey.ruby", "constant.language.symbol.interpolated.ruby", "punctuation.definition.constant.ruby", "punctuation.definition.constant.hashkey.ruby"], gold, "", "Ruby symbols"),
         t(["variable.other.readwrite.instance.ruby", "variable.other.readwrite.class.ruby", "variable.other.readwrite.global.ruby", "punctuation.definition.variable.ruby"], rose, "", "Ruby instance variables"),
 
         # Shell
