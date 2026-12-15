@@ -1,5 +1,7 @@
 # Contributing
 
+> **Deprecated:** Claude Sleek is no longer maintained, so new issues and pull requests will not be reviewed. The notes below are kept for anyone working on a fork.
+
 Thanks for taking a look. Claude Sleek is a small project, so this is short.
 
 ## Reporting a color that looks off

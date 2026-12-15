@@ -4,6 +4,8 @@
 
 # Claude Sleek
 
+> **Deprecated:** Claude Sleek is no longer maintained and will not receive further updates. The last release (2.2.0) stays available and keeps working, and you're free to keep using, fork or modify it under the MIT license. Issues and pull requests will not be addressed.
+
 Warm, modern, minimal color themes built around a terracotta accent. Three looks (dark, true black, light), each with a no-italics variant, plus High Contrast versions of the dark and light themes. Tuned for readable code and a calm, flat interface.
 
 > Unofficial. This is a fan-made theme inspired by Claude's look and is not affiliated with or endorsed by Anthropic.

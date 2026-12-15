@@ -1,7 +1,7 @@
 {
   "name": "claude-sleek",
   "displayName": "Claude Sleek",
-  "description": "Warm, modern, minimal themes inspired by Claude: Ember (dark), Ember Black (OLED) and Parchment (light), each with a no-italics variant, plus High Contrast versions of Ember and Parchment. Unofficial and not affiliated with Anthropic.",
+  "description": "Deprecated and no longer maintained. Warm, modern, minimal themes inspired by Claude: Ember (dark), Ember Black (OLED) and Parchment (light), each with a no-italics variant, plus High Contrast versions of Ember and Parchment. Unofficial and not affiliated with Anthropic.",
   "version": "2.2.0",
   "publisher": "kernnull",
   "license": "MIT",
