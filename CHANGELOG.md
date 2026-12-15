@@ -1,5 +1,7 @@
 # Changelog
 
+> **Deprecated:** Claude Sleek is no longer maintained. 2.2.0 is the final release, and no further versions are planned.
+
 ## 2.2.0
 
 Two checks that prove the themes are correct, and the color fixes the new checks called for.
